@@ -976,7 +976,7 @@
     const avisoEl = document.getElementById('avisoCobertura');
     const anoIni = marco.getFullYear(), anoFim = dataFinal.getFullYear();
     if(COVER_MIN !== null && (anoIni < COVER_MIN || anoFim > COVER_MAX)){
-      avisoEl.textContent = `Atenção: a planilha só tem feriados de ${COVER_MIN} a ${COVER_MAX}. Cadastre os feriados do período calculado antes de confiar neste resultado.`;
+      avisoEl.textContent = `Atenção: a planilha só tem feriados de ${COVER_MIN} a ${COVER_MAX}.`;
       avisoEl.style.display = 'block';
     } else {
       avisoEl.style.display = 'none';
